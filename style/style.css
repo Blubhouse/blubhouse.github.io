@@ -1,0 +1,50 @@
+/*BODY*/
+body {
+    background-color: white;
+    font-family: courier;
+    display: flex;
+    flex-direction: column;
+    font-size: 20pt;
+    justify-content: center;
+}
+
+/*CLASSES*/
+.title {
+    text-align: center;
+    color: magenta;
+    text-decoration: underline;
+    position: relative;
+}
+.boldedDescription {
+    margin: 0 auto;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    width: 800px;
+}
+.paragraph {
+    color: black;
+    font-size: 15pt;
+    width: 50vw;
+}
+.footer {
+    margin: 0 auto;
+    text-align: center;
+    font-size: 10pt;
+    position: relative;
+}
+
+/*GLOBALS SETTINGS*/
+a {
+    font-size: 15pt;
+    color: blue;
+}
+iframe {
+    width: 400px;
+    height: 350px;
+    border: 2px solid gray;
+}
+img {
+    width: 1500px;
+    height: 600px;
+}
